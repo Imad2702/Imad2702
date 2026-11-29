@@ -55,11 +55,25 @@
 
 **🔀 49 Total PRs**
 &nbsp;&nbsp; • &nbsp;&nbsp;
-**🟢 27 Merged PRs**
+**🟢 28 Merged PRs**
 
 </div>
 
 <table width="100%">
+
+<tr>
+<td>
+
+ **test(ci): exempt verify-release-recovery from build dependency and pin dry-run refusal (#9562)** <br><sub>LearningCircuit/local-deep-research</sub>
+
+</td>
+
+<td align="right">
+<a href="https://github.com/LearningCircuit/local-deep-research/pull/9623">
+<img src="https://img.shields.io/badge/VIEW-7AA2F7?style=flat-square&logo=github&logoColor=1a1b27" />
+</a>
+</td>
+</tr>
 
 <tr>
 <td>
@@ -187,26 +201,12 @@
 </td>
 </tr>
 
-<tr>
-<td>
-
- **perf(chunking): slice windows in the recursive splitter&#x27;s empty-separator fallback** <br><sub>LearningCircuit/local-deep-research</sub>
-
-</td>
-
-<td align="right">
-<a href="https://github.com/LearningCircuit/local-deep-research/pull/8007">
-<img src="https://img.shields.io/badge/VIEW-7AA2F7?style=flat-square&logo=github&logoColor=1a1b27" />
-</a>
-</td>
-</tr>
-
 </table>
 
 <div align="center">
 
 <sub>
-Showing latest 10 of 27 merged pull requests to other projects
+Showing latest 10 of 28 merged pull requests to other projects
 &nbsp; • &nbsp;
 <a href="https://github.com/pulls?q=is%3Amerged+is%3Apr+author%3AImad2702+-user%3AImad2702">see all</a>
 </sub>
