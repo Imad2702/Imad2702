@@ -55,11 +55,39 @@
 
 **🔀 56 Total PRs**
 &nbsp;&nbsp; • &nbsp;&nbsp;
-**🟢 31 Merged PRs**
+**🟢 33 Merged PRs**
 
 </div>
 
 <table width="100%">
+
+<tr>
+<td>
+
+ **fix(pharmgx-reporter): show &#x27;not carried&#x27; for uncarried alleles in variant table (#990)** <br><sub>ClawBio/ClawBio</sub>
+
+</td>
+
+<td align="right">
+<a href="https://github.com/ClawBio/ClawBio/pull/1050">
+<img src="https://img.shields.io/badge/VIEW-7AA2F7?style=flat-square&logo=github&logoColor=1a1b27" />
+</a>
+</td>
+</tr>
+
+<tr>
+<td>
+
+ **test(claw-metagenomics): add parser/pipeline tests and fix HUMAnN3 header parsing** <br><sub>ClawBio/ClawBio</sub>
+
+</td>
+
+<td align="right">
+<a href="https://github.com/ClawBio/ClawBio/pull/1052">
+<img src="https://img.shields.io/badge/VIEW-7AA2F7?style=flat-square&logo=github&logoColor=1a1b27" />
+</a>
+</td>
+</tr>
 
 <tr>
 <td>
@@ -173,40 +201,12 @@
 </td>
 </tr>
 
-<tr>
-<td>
-
- **fix(library): address background download review follow-ups (#8183)** <br><sub>LearningCircuit/local-deep-research</sub>
-
-</td>
-
-<td align="right">
-<a href="https://github.com/LearningCircuit/local-deep-research/pull/8207">
-<img src="https://img.shields.io/badge/VIEW-7AA2F7?style=flat-square&logo=github&logoColor=1a1b27" />
-</a>
-</td>
-</tr>
-
-<tr>
-<td>
-
- **fix(coverage): stamp measurement_commit on re-read coverage reports (#5744)** <br><sub>repowise-dev/repowise</sub>
-
-</td>
-
-<td align="right">
-<a href="https://github.com/repowise-dev/repowise/pull/5770">
-<img src="https://img.shields.io/badge/VIEW-7AA2F7?style=flat-square&logo=github&logoColor=1a1b27" />
-</a>
-</td>
-</tr>
-
 </table>
 
 <div align="center">
 
 <sub>
-Showing latest 10 of 31 merged pull requests to other projects
+Showing latest 10 of 33 merged pull requests to other projects
 &nbsp; • &nbsp;
 <a href="https://github.com/pulls?q=is%3Amerged+is%3Apr+author%3AImad2702+-user%3AImad2702">see all</a>
 </sub>
