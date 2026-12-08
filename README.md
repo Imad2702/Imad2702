@@ -53,13 +53,41 @@
 <!--START_MERGED_PRS-->
 <div align="center">
 
-**🔀 59 Total PRs**
+**🔀 60 Total PRs**
 &nbsp;&nbsp; • &nbsp;&nbsp;
-**🟢 35 Merged PRs**
+**🟢 37 Merged PRs**
 
 </div>
 
 <table width="100%">
+
+<tr>
+<td>
+
+ **chore(img): remove large media files and point slides video to release asset (#1115)** <br><sub>ClawBio/ClawBio</sub>
+
+</td>
+
+<td align="right">
+<a href="https://github.com/ClawBio/ClawBio/pull/1125">
+<img src="https://img.shields.io/badge/VIEW-7AA2F7?style=flat-square&logo=github&logoColor=1a1b27" />
+</a>
+</td>
+</tr>
+
+<tr>
+<td>
+
+ **fix(pharmgx-reporter): keep CYP2D6 *41/*10 ahead of *2 backbone marker(1080)** <br><sub>ClawBio/ClawBio</sub>
+
+</td>
+
+<td align="right">
+<a href="https://github.com/ClawBio/ClawBio/pull/1128">
+<img src="https://img.shields.io/badge/VIEW-7AA2F7?style=flat-square&logo=github&logoColor=1a1b27" />
+</a>
+</td>
+</tr>
 
 <tr>
 <td>
@@ -173,40 +201,12 @@
 </td>
 </tr>
 
-<tr>
-<td>
-
- **fix(library): isolate egress PolicyDeniedError per downloader in fallback chain (#9135)** <br><sub>LearningCircuit/local-deep-research</sub>
-
-</td>
-
-<td align="right">
-<a href="https://github.com/LearningCircuit/local-deep-research/pull/9137">
-<img src="https://img.shields.io/badge/VIEW-7AA2F7?style=flat-square&logo=github&logoColor=1a1b27" />
-</a>
-</td>
-</tr>
-
-<tr>
-<td>
-
- **fix(dotnet): unify test-project verdict so xunit.v3-only projects are classified as tests** <br><sub>repowise-dev/repowise</sub>
-
-</td>
-
-<td align="right">
-<a href="https://github.com/repowise-dev/repowise/pull/5878">
-<img src="https://img.shields.io/badge/VIEW-7AA2F7?style=flat-square&logo=github&logoColor=1a1b27" />
-</a>
-</td>
-</tr>
-
 </table>
 
 <div align="center">
 
 <sub>
-Showing latest 10 of 35 merged pull requests to other projects
+Showing latest 10 of 37 merged pull requests to other projects
 &nbsp; • &nbsp;
 <a href="https://github.com/pulls?q=is%3Amerged+is%3Apr+author%3AImad2702+-user%3AImad2702">see all</a>
 </sub>
