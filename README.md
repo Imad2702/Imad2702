@@ -53,13 +53,55 @@
 <!--START_MERGED_PRS-->
 <div align="center">
 
-**🔀 62 Total PRs**
+**🔀 64 Total PRs**
 &nbsp;&nbsp; • &nbsp;&nbsp;
-**🟢 37 Merged PRs**
+**🟢 40 Merged PRs**
 
 </div>
 
 <table width="100%">
+
+<tr>
+<td>
+
+ **fix: preserve TaskState.tools when assigned from itself or a view over it** <br><sub>UKGovernmentBEIS/inspect_ai</sub>
+
+</td>
+
+<td align="right">
+<a href="https://github.com/UKGovernmentBEIS/inspect_ai/pull/7282">
+<img src="https://img.shields.io/badge/VIEW-7AA2F7?style=flat-square&logo=github&logoColor=1a1b27" />
+</a>
+</td>
+</tr>
+
+<tr>
+<td>
+
+ **fix: normalize displacement for isolated boids so they move at configured speed** <br><sub>mesa/mesa</sub>
+
+</td>
+
+<td align="right">
+<a href="https://github.com/mesa/mesa/pull/4561">
+<img src="https://img.shields.io/badge/VIEW-7AA2F7?style=flat-square&logo=github&logoColor=1a1b27" />
+</a>
+</td>
+</tr>
+
+<tr>
+<td>
+
+ **fix(nutrigx): write complete reproducibility bundle after result.json (#1146)** <br><sub>ClawBio/ClawBio</sub>
+
+</td>
+
+<td align="right">
+<a href="https://github.com/ClawBio/ClawBio/pull/1147">
+<img src="https://img.shields.io/badge/VIEW-7AA2F7?style=flat-square&logo=github&logoColor=1a1b27" />
+</a>
+</td>
+</tr>
 
 <tr>
 <td>
@@ -159,54 +201,12 @@
 </td>
 </tr>
 
-<tr>
-<td>
-
- **fix(llm): flatten all non-text blocks and correct model_kwargs drop wording (follow-up to #8565)** <br><sub>LearningCircuit/local-deep-research</sub>
-
-</td>
-
-<td align="right">
-<a href="https://github.com/LearningCircuit/local-deep-research/pull/8580">
-<img src="https://img.shields.io/badge/VIEW-7AA2F7?style=flat-square&logo=github&logoColor=1a1b27" />
-</a>
-</td>
-</tr>
-
-<tr>
-<td>
-
- **fix(ui): make coverage command configurable and default to neutral repowise coverage add (#5747)** <br><sub>repowise-dev/repowise</sub>
-
-</td>
-
-<td align="right">
-<a href="https://github.com/repowise-dev/repowise/pull/5773">
-<img src="https://img.shields.io/badge/VIEW-7AA2F7?style=flat-square&logo=github&logoColor=1a1b27" />
-</a>
-</td>
-</tr>
-
-<tr>
-<td>
-
- **test(ci): exempt verify-release-recovery from build dependency and pin dry-run refusal (#9562)** <br><sub>LearningCircuit/local-deep-research</sub>
-
-</td>
-
-<td align="right">
-<a href="https://github.com/LearningCircuit/local-deep-research/pull/9623">
-<img src="https://img.shields.io/badge/VIEW-7AA2F7?style=flat-square&logo=github&logoColor=1a1b27" />
-</a>
-</td>
-</tr>
-
 </table>
 
 <div align="center">
 
 <sub>
-Showing latest 10 of 37 merged pull requests to other projects
+Showing latest 10 of 40 merged pull requests to other projects
 &nbsp; • &nbsp;
 <a href="https://github.com/pulls?q=is%3Amerged+is%3Apr+author%3AImad2702+-user%3AImad2702">see all</a>
 </sub>
